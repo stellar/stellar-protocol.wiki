@@ -30,3 +30,14 @@ https://github.com/stellar/stellar-protocol/issues/175
 
 ## Indivisible Assets
 https://github.com/stellar/stellar-protocol/issues/113
+
+# Payment channels and other "smart contracts"
+
+## Signatures or preauthorizations specifying flexible sequence numbers (so order doesn't matter)
+https://github.com/stellar/stellar-protocol/issues/88
+
+## Ability to create accounts with predefined signers and predictable sequence numbers
+https://github.com/stellar/stellar-protocol/issues/99
+
+## Non-atomic operations
+It would be helpful if there were a way to have a single failed Payment operation (because the destination account does not exist) or failed CreateAccount operation (because the account already exists) not cause all other operations to fail.
