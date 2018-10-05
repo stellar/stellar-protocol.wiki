@@ -1,4 +1,4 @@
-# Network throttling and fee management
+# Fee system
 
 
 ## Make the fee specified in a transaction a max amount the user will pay
