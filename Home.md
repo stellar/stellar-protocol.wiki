@@ -4,7 +4,7 @@ This page is used to complement discussions of draft proposals by providing grou
 
 Issues can be referenced multiple times when it makes sense (that is a sign that a feature is versatile, a good thing!).
 
-# Fee management
+# Network throttling and fee management
 
 ## Make the fee specified in a transaction a max amount the user will pay
 https://github.com/stellar/stellar-protocol/issues/133
