@@ -22,8 +22,9 @@ https://github.com/stellar/stellar-protocol/issues/112
 
 # Order book improvements
 
-## Allow asset issuers to require authorization per transaction
-https://github.com/stellar/stellar-protocol/issues/135
+## CoSigned Assets
+https://github.com/stellar/stellar-protocol/issues/146
+
 
 ## Expiring offers
 https://github.com/stellar/stellar-protocol/issues/175
