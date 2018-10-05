@@ -25,12 +25,14 @@ https://github.com/stellar/stellar-protocol/issues/112
 ## CoSigned Assets
 https://github.com/stellar/stellar-protocol/issues/146
 
-
 ## Expiring offers
 https://github.com/stellar/stellar-protocol/issues/175
 
 ## Indivisible Assets
 https://github.com/stellar/stellar-protocol/issues/113
+
+## Allow buy offers
+https://github.com/stellar/stellar-protocol/issues/180
 
 # Payment channels and other "smart contracts"
 
