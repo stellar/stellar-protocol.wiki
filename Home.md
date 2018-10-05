@@ -44,3 +44,8 @@ https://github.com/stellar/stellar-protocol/issues/99
 
 ## Non-atomic operations
 It would be helpful if there were a way to have a single failed Payment operation (because the destination account does not exist) or failed CreateAccount operation (because the account already exists) not cause all other operations to fail.
+
+# Improve Issuer Experience
+
+## Allow sending account to add trustline on receiving account
+https://github.com/stellar/stellar-protocol/issues/188
