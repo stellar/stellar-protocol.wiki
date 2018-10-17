@@ -6,7 +6,7 @@ Issues can be referenced multiple times when it makes sense (that is a sign that
 
 [[Desired Features]] - Things we would like the network to be able to do.
 
-[[Short Listed]] - Protocol proposals that are nearing inclusion.  
+[[Protocol Roadmap]] - Protocol proposals that are nearing inclusion and what is coming down the pipe.
 
 [[Debating]] - Ideas for new things to add or changes that we are debating.
 
