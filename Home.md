@@ -8,4 +8,6 @@ Issues can be referenced multiple times when it makes sense (that is a sign that
 
 [[Short Listed]] - Protocol proposals that are nearing inclusion.  
 
+[[Debating]] - Ideas for new things to add or changes that we are debating.
+
 [[Protocol Proposals]] - Pool of proposals that are being considered.
