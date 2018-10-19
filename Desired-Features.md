@@ -3,4 +3,7 @@ What features do we need to add to the protocol. There are always multiple ways 
 
 ***
 
+**Jump through less hoops to make contracts**
+
+**Orderbook improvements**
 
