@@ -19,7 +19,7 @@ https://github.com/stellar/stellar-protocol/issues/135
 <br><br>
 
 **force trust on send**<br>
-Mailing list debate: https://groups.google.com/forum/#!topic/stellar-dev/VUQ1Wfg_6xc
+Mailing list debate: https://groups.google.com/forum/#!topic/stellar-dev/VUQ1Wfg_6xc<br>
 The idea here is that you can send an asset to a wallet that doesn’t (yet) trust that asset by paying the trustline cost (in XLM) along with whatever you’re sending. Or 2x the trustline cost--with the extra trustline cost going to inflation--the multiple can even be higher if discouraging spam is paramount. But requiring action by the recipient before they can get something that, in most practical cases, they would want is a really bad UX. It makes path payments annoying. It makes the practical and common use case of “oh I’m gonna give my friend Tom some ETH*whatever” very cumbersome. It also makes meaningful airdrops impossible.
 
 <br><br>
